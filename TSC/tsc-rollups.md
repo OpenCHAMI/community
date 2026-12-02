@@ -82,3 +82,37 @@ Replacing:
 - **GitHub Handle:** [@haroldlongley](https://github.com/haroldlongley)
 - **Effective Date:** 02/226
 - **Reason:** Better align HPE technical leadership with development leadership
+
+## TSC Member Replacement
+- **Proposed By:** Shawn Brown
+- **New Member Name:**  Jay DePasse
+- **GitHub Handle:** [jvd10](https://github.com/jvd10)
+- **Affiliation:** HPE
+- **Proposed Term Start:** 02/26
+- **Proposed Term End:** 06/26
+- **Justification:** Jay manages the team that is handling development of OpenCHAMI at HPE.
+
+Replacing:
+
+- **Name:** Harold Longley
+- **GitHub Handle:** [@haroldlongley](https://github.com/haroldlongley)
+- **Effective Date:** 02/226
+- **Reason:** Better align HPE technical leadership with development leadership
+
+## TSC Member Re-nomination
+- **Proposed By:** Jay DePasse
+- **New Member Name:**  Jay DePasse
+- **GitHub Handle:** [jvd10](https://github.com/jvd10)
+- **Affiliation:** HPE
+- **Proposed Term Start:** 12/26
+- **Proposed Term End:** 12/27
+- **Justification:** Jay manages the team that is handling development of OpenCHAMI at HPE.
+
+Replacing:
+
+- **Name:** Jay DePasse
+- **GitHub Handle:** [jvd10](https://github.com/jvd10)
+- **Effective Date:** 12/26
+- **Reason:** Better align HPE technical leadership with development leadership
+
+
